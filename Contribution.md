@@ -10,4 +10,4 @@
 
 ## DUI
 *Waht is DUI?* DUI is an UI system that have the similar code style of flutter and swiftUI, allows you to quick build your UI.
-find out more at [here](./DUI.md).
+find out more at [here](https://github.com/ljcucc/MediaProcessor/wiki/DUI-Reference).
