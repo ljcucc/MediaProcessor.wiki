@@ -39,7 +39,7 @@ MediaProcessor:
 But if you use MediaProcessor to edit, the crop action is a layer, the layer accepts the resources above and then transfers the result from below. If the crop layer is removed, the result is that the picture is not cropped. With this operation, the user can edit the picture without affecting the overall project.
 
 ## 🌐 More Languages
-* [🇹🇼 Taiwan Mandarin 台灣國語](https://github.com/ljcucc/MediaProcessor/wiki/TW-%E5%8D%94%E4%BD%9C)
+* [🇹🇼 Taiwan Mandarin 台灣國語](https://github.com/ljcucc/MediaProcessor/wiki/TW-Contribution-%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB---%E5%8D%94%E4%BD%9C)
 * 🇭🇰 Simplified Chinese 簡體中文 (🚧 完成中…… 🚧)
 ## 🏗 Structure of project
 （🚧 Working…… 🚧）
