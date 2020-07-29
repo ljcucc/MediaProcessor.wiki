@@ -1,4 +1,4 @@
-🚧 (Under construction... pull request is welcome!)
+🚧 (Under development ... pull request is welcome!)
 # MediaProcessor
 The Media Processor is a minimalist image Media editor.
 
